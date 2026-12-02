@@ -1,0 +1,125 @@
+{
+  "sessions": 1000,
+  "teachers": 50,
+  "columns_raw": 14,
+  "missing_values": {
+    "Teacher_ID": 0,
+    "Session_Date": 0,
+    "Delivery_Effectiveness": 0,
+    "Linguistic_Clarity": 0,
+    "Student_Interaction": 0,
+    "Student_Engagement": 0,
+    "Classroom_Management": 0,
+    "Teaching_Material_Quality": 0,
+    "Innovation_in_Teaching": 0,
+    "Overall_Student_Feedback": 0,
+    "Session_Duration_Minutes": 0,
+    "Temporal_Session_Index": 0,
+    "Teaching_Quality_Score": 0,
+    "Teaching_Quality_Class": 0
+  },
+  "teaching_quality_class_counts": {
+    "Low": 363,
+    "Medium": 632,
+    "High": 5
+  },
+  "raw_metric_stats": {
+    "Delivery_Effectiveness": {
+      "min": 5,
+      "max": 10,
+      "mean": 7.557,
+      "sd": 1.696
+    },
+    "Linguistic_Clarity": {
+      "min": 4,
+      "max": 10,
+      "mean": 6.991,
+      "sd": 1.96
+    },
+    "Student_Interaction": {
+      "min": 3,
+      "max": 10,
+      "mean": 6.502,
+      "sd": 2.329
+    },
+    "Student_Engagement": {
+      "min": 4,
+      "max": 10,
+      "mean": 6.947,
+      "sd": 2.019
+    },
+    "Classroom_Management": {
+      "min": 5,
+      "max": 10,
+      "mean": 7.441,
+      "sd": 1.681
+    },
+    "Teaching_Material_Quality": {
+      "min": 4,
+      "max": 10,
+      "mean": 7.059,
+      "sd": 1.948
+    },
+    "Innovation_in_Teaching": {
+      "min": 3,
+      "max": 10,
+      "mean": 6.523,
+      "sd": 2.25
+    }
+  },
+  "centered_columns": [
+    {
+      "column": "Delivery_Effectiveness_centered",
+      "mean": 0.554143,
+      "sd": 1.615059
+    },
+    {
+      "column": "Linguistic_Clarity_centered",
+      "mean": -0.011857,
+      "sd": 1.833398
+    },
+    {
+      "column": "Student_Interaction_centered",
+      "mean": -0.500857,
+      "sd": 2.116784
+    },
+    {
+      "column": "Student_Engagement_centered",
+      "mean": -0.055857,
+      "sd": 1.876341
+    },
+    {
+      "column": "Classroom_Management_centered",
+      "mean": 0.438143,
+      "sd": 1.568013
+    },
+    {
+      "column": "Teaching_Material_Quality_centered",
+      "mean": 0.056143,
+      "sd": 1.819041
+    },
+    {
+      "column": "Innovation_in_Teaching_centered",
+      "mean": -0.479857,
+      "sd": 2.042848
+    }
+  ],
+  "model_inputs": [
+    "z_Delivery_Effectiveness",
+    "z_Linguistic_Clarity",
+    "z_Student_Interaction",
+    "z_Student_Engagement",
+    "z_Classroom_Management",
+    "z_Teaching_Material_Quality",
+    "z_Innovation_in_Teaching"
+  ],
+  "excluded_from_inputs": [
+    "Overall_Student_Feedback",
+    "Teaching_Quality_Score",
+    "Teaching_Quality_Class",
+    "Teacher_ID",
+    "Session_Date",
+    "Temporal_Session_Index",
+    "Session_Duration_Minutes"
+  ]
+}
