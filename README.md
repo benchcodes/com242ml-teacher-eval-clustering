@@ -16,11 +16,13 @@ No accounts, API keys, or environment variables are needed. Everything runs loca
 
 | Member | Role | Tasks |
 |---|---|---|
-| **Bench Culubong** | Lead / data engineering | GitHub repo + board setup, preprocessing (row-centering, z-score), teacher roster + privacy decision, submission checklist, final review & submission |
+| **Bench Culubong** | Lead / oversight | GitHub repo + board setup, preprocessing (row-centering, z-score), submission checklist, final review & submission (final checking only); oversees all tasks |
 | **John Senita** | Exploratory analysis | Distributions, correlation heatmap, PCA scree plot and loadings, `pca_scores.csv` + `pca_loadings.csv` |
 | **Jonald Rodulfo** | Clustering | K-Means k-selection, HDBSCAN tuning, bootstrap stability, `cluster_labels.csv`, `cluster_metrics.json`, `model_bundle.joblib` |
 | **Leona Charlize De Chavez** | Literature, profiling, writing | Literature synthesis + limitations, model comparison, cluster profiles across all 9 metrics, teacher-level profiles (`teacher_profiles.csv`), final report |
-| **Jhon Roy Gamboa** | Delivery | Streamlit dashboard (public URL) with Teacher Report tab (`teacher_roster.csv` lookup), slide deck + dry run |
+| **Jhon Roy Gamboa** | Delivery | Streamlit dashboard (public URL) with Teacher Report tab (`teacher_roster.csv` lookup), teacher roster + privacy decision, slide deck + dry run |
+
+Bench is assigned only to final checking — the submission checklist and final review & submission — and oversees all other tasks.
 
 ## Repository structure
 
@@ -116,7 +118,7 @@ All open tasks start **Tuesday, January 5, 2027** on ClickUp. Dates below match 
 | EDA + PCA (+ `pca_scores.csv`, `pca_loadings.csv`) | John | Fri, Jan 8, 2027 |
 | Literature review + limitations section | Leona | Mon, Jan 11, 2027 |
 | Clustering (K-Means vs HDBSCAN) + model bundle | Jonald | Fri, Jan 15, 2027 |
-| Teacher roster + privacy decision (`data/teacher_roster.csv`) | Bench | Fri, Jan 15, 2027 |
+| Teacher roster + privacy decision (`data/teacher_roster.csv`) | Jhon Roy | Fri, Jan 15, 2027 |
 | Model comparison + cluster profiles + teacher profiles | Leona | Fri, Jan 22, 2027 |
 | Submission checklist + verify deliverables | Bench | Mon, Jan 25, 2027 |
 | Final report | Leona | Wed, Jan 27, 2027 |

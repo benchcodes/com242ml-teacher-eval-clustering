@@ -1,6 +1,6 @@
 # Week 1 stand-up — kickoff
 
-> **Update (Dec 29, 2026):** All open tasks now start **Tuesday, January 5, 2027** on ClickUp. The literature review is due **Jan 11**, and a teacher roster + privacy-decision task (Bench, due **Jan 15**) was added so the dashboard can look up a teacher by name and show a Teaching Profile Report (anonymous labels unless privacy is approved).
+> **Update (Dec 29, 2026):** All open tasks now start **Tuesday, January 5, 2027** on ClickUp. The literature review is due **Jan 11**, and a teacher roster + privacy-decision task (Jhon Roy, due **Jan 15**) was added so the dashboard can look up a teacher by name and show a Teaching Profile Report (anonymous labels unless privacy is approved). Bench is assigned only to final checking (submission checklist + final review & submission) and oversees all tasks.
 
 **Date:** Thursday, December 3, 2026 · 30 minutes
 **Attendees:** Bench Culubong, John Senita, Jonald Rodulfo, Leona Charlize De Chavez, Jhon Roy Gamboa
@@ -13,7 +13,7 @@
 | Bench | GitHub repo, folder structure, board check, weekly stand-up | Done — repo live, `/data /notebooks /dashboard /reports /docs` created, all 11 ClickUp tasks have an owner and a due date |
 | Bench | Data cleaning: row-center 7 metrics, z-score, data dictionary | In progress — `01_preprocessing.ipynb` and `data_clean.csv` (1,000 × 26) ready for review |
 | Leona | Literature review (Mabena et al., 2021) + limitations | Not started — due Jan 11 |
-| Bench | Teacher roster + privacy decision (`teacher_roster.csv`) | Scheduled — start Jan 5, due Jan 15 |
+| Jhon Roy | Teacher roster + privacy decision (`teacher_roster.csv`) | Scheduled — start Jan 5, due Jan 15 |
 | John | EDA + PCA | Scheduled — start Jan 5, due Jan 8 |
 | Jonald | Clustering (K-Means, HDBSCAN) | Scheduled — start Jan 5, due Jan 15 |
 | Jhon Roy | Streamlit dashboard (incl. Teacher Report tab), slides | Scheduled — start Jan 5, due Jan 28 / Jan 29 |
